@@ -89,7 +89,10 @@ DOMAIN-SUFFIX,mixin.one
 DOMAIN-SUFFIX,mixin.network
 DOMAIN-SUFFIX,mixin.zone
 DOMAIN-SUFFIX,mixin.im
+DOMAIN-SUFFIX,mixin.dev
 DOMAIN-SUFFIX,zeromesh.net
+DOMAIN-SUFFIX,pando.im
+DOMAIN-SUFFIX,fox.one
 DOMAIN-SUFFIX,ethena.fi
 DOMAIN-SUFFIX,ethenapay.co
 DOMAIN-SUFFIX,ethena.network
