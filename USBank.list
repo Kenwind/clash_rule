@@ -1,0 +1,51 @@
+#!name=US Bank & Fintech
+#!desc=美国银行与跨境金融分流（优先走美国家宽）
+#!updated=2026-12-26
+
+# --- SoFi ---
+DOMAIN-SUFFIX,sofi.com
+DOMAIN-SUFFIX,sofi.org
+DOMAIN-SUFFIX,soficdn.com
+DOMAIN-SUFFIX,sofistatic.com
+DOMAIN-SUFFIX,galileo-ft.com
+
+# --- Capital One ---
+DOMAIN-SUFFIX,capitalone.com
+DOMAIN-SUFFIX,capitalone360.com
+DOMAIN-SUFFIX,capitalonebank.com
+DOMAIN-SUFFIX,capitaloneshopping.com
+DOMAIN-SUFFIX,capitalone.co.uk
+DOMAIN-SUFFIX,c1cdn.com
+
+# --- American Express (Amex) ---
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,amex.com
+DOMAIN-SUFFIX,aexp.com
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,amexnetwork.com
+DOMAIN-SUFFIX,amexgbt.com
+DOMAIN-SUFFIX,myamericanexpress.com
+
+# --- Revolut ---
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,revolut.me
+DOMAIN-SUFFIX,revolut.dev
+DOMAIN-SUFFIX,rev.money
+
+# --- Other Major US Banks & Fintech (optional / common) ---
+DOMAIN-SUFFIX,chase.com
+DOMAIN-SUFFIX,jpmorgan.com
+DOMAIN-SUFFIX,jpmorganchase.com
+DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citibank.com
+DOMAIN-SUFFIX,citicards.com
+DOMAIN-SUFFIX,bankofamerica.com
+DOMAIN-SUFFIX,bofa.com
+DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,discovercard.com
+DOMAIN-SUFFIX,mercury.com
+DOMAIN-SUFFIX,zellepay.com
+DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,cash.app
+DOMAIN-SUFFIX,plaid.com

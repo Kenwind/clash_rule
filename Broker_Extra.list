@@ -1,0 +1,40 @@
+#!name=Broker Extra
+#!desc=券商分流补充规则（配合 Arthur-vx/broker-rules 使用）
+#!updated=2026-12-26
+
+# --- Interactive Brokers (IBKR / 盈透) ---
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-SUFFIX,interactivebrokers.co.uk
+DOMAIN-SUFFIX,interactivebrokers.com.sg
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkr.com.hk
+DOMAIN-SUFFIX,ibllc.com
+DOMAIN-SUFFIX,ibkrguides.com
+DOMAIN-SUFFIX,ibkr.info
+
+# --- 华泰涨乐全球通 (华泰国际，香港) ---
+DOMAIN-SUFFIX,htsc.com.hk
+DOMAIN-SUFFIX,htsc.hk
+DOMAIN-SUFFIX,zhangle.com.hk
+
+# --- Charles Schwab / Fidelity / US Brokers ---
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,fidelity.com
+DOMAIN-SUFFIX,fidelity.com.hk
+DOMAIN-SUFFIX,robinhood.com
+DOMAIN-SUFFIX,webull.com
+DOMAIN-SUFFIX,webullfintech.com
+DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,tastytrade.com
+DOMAIN-SUFFIX,vanguard.com
+
+# --- HK / Global Brokers 补充 ---
+DOMAIN-SUFFIX,usmart.hk
+DOMAIN-SUFFIX,usmartsg.com
+DOMAIN-SUFFIX,hstong.com
+DOMAIN-SUFFIX,snowballsecurities.com
+DOMAIN-SUFFIX,snowball-x.com
+DOMAIN-SUFFIX,tradingview.com
