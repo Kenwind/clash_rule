@@ -54,3 +54,10 @@ DOMAIN-SUFFIX,zellepay.com
 DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,cash.app
 DOMAIN-SUFFIX,plaid.com
+
+# --- Bank Aggregators (SimpleFIN Bridge / MX / Finicity / Yodlee) ---
+DOMAIN-SUFFIX,simplefin.org
+DOMAIN-SUFFIX,mx.com
+DOMAIN-SUFFIX,moneydesktop.com
+DOMAIN-SUFFIX,finicity.com
+DOMAIN-SUFFIX,yodlee.com
