@@ -32,6 +32,11 @@ DOMAIN-SUFFIX,revolut.me
 DOMAIN-SUFFIX,revolut.dev
 DOMAIN-SUFFIX,rev.money
 
+# --- Wise ---
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise-static.com
+
 # --- Other Major US Banks & Fintech (optional / common) ---
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,jpmorgan.com

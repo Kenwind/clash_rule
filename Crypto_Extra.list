@@ -76,8 +76,35 @@ DOMAIN-SUFFIX,bfxdata.com
 DOMAIN-SUFFIX,tether.to
 DOMAIN-KEYWORD,bitfinex
 
-# --- Other Crypto / Web3 ---
+# --- Other Crypto / Web3 / U-Cards (来自 iPhone Duo App 盘点) ---
 DOMAIN-SUFFIX,fluidkey.com
+DOMAIN-SUFFIX,fluidkey.app
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,onekey-asset.com
+DOMAIN-SUFFIX,onekeycn.com
+DOMAIN-SUFFIX,bit.com
+DOMAIN-SUFFIX,matrixport.com
+DOMAIN-SUFFIX,matrixport.io
+DOMAIN-SUFFIX,mixin.one
+DOMAIN-SUFFIX,mixin.network
+DOMAIN-SUFFIX,mixin.zone
+DOMAIN-SUFFIX,mixin.im
+DOMAIN-SUFFIX,zeromesh.net
+DOMAIN-SUFFIX,ethena.fi
+DOMAIN-SUFFIX,ethenapay.co
+DOMAIN-SUFFIX,ethena.network
+DOMAIN-SUFFIX,ether.fi
+DOMAIN-SUFFIX,etherfi.com
+DOMAIN-SUFFIX,etherfi.cash
+DOMAIN-SUFFIX,infini.money
+DOMAIN-SUFFIX,infini.global
+DOMAIN-SUFFIX,plasma.to
+DOMAIN-SUFFIX,plasma.one
+DOMAIN-SUFFIX,orca.so
+DOMAIN-SUFFIX,stably.io
+DOMAIN-SUFFIX,orcamoney.com
+DOMAIN-SUFFIX,wirexapp.com
+DOMAIN-SUFFIX,wirexpaychain.com
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,coingecko.com

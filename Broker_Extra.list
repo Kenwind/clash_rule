@@ -17,6 +17,19 @@ DOMAIN-SUFFIX,ibkr.info
 DOMAIN-SUFFIX,htsc.com.hk
 DOMAIN-SUFFIX,htsc.hk
 DOMAIN-SUFFIX,zhangle.com.hk
+DOMAIN-SUFFIX,zlqqt.com
+
+# --- 致富证券 ChiefTrade / 发发证券 FaFa ---
+DOMAIN-SUFFIX,chiefgroup.com.hk
+DOMAIN-SUFFIX,chiefsec.com.hk
+DOMAIN-SUFFIX,chieftrade.com
+DOMAIN-SUFFIX,fafasec.com
+DOMAIN-SUFFIX,hkpanda.com
+
+# --- Autopilot (US) ---
+DOMAIN-SUFFIX,joinautopilot.com
+DOMAIN-SUFFIX,autopilotapp.io
+DOMAIN-SUFFIX,iris.finance
 
 # --- Charles Schwab / Fidelity / US Brokers ---
 DOMAIN-SUFFIX,schwab.com

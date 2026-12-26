@@ -168,3 +168,7 @@ DOMAIN-SUFFIX, jasper.ai
 DOMAIN-SUFFIX, clipdrop.co
 # Cloudflare AI
 DOMAIN-SUFFIX, gateway.ai.cloudflare.com
+
+# --- [Amp / Plaud] ---
+DOMAIN-SUFFIX, ampcode.com
+DOMAIN-SUFFIX, plaud.ai

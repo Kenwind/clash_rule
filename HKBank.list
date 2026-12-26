@@ -1,0 +1,41 @@
+#!name=HK Bank & Insurance
+#!desc=香港银行、港险与本地金融 App 分流（优先香港节点，不可用时回落直连，避免走美国 IP 触发风控）
+#!updated=2026-12-26
+
+# --- HSBC HK / Easy Invest / PayMe / Reward+ ---
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.hk
+
+# --- BOCHK 中银香港 ---
+DOMAIN-SUFFIX,bochk.com
+
+# --- Hang Seng 恒生香港 ---
+DOMAIN-SUFFIX,hangseng.com
+
+# --- ZA Bank 众安银行 ---
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zabank.com.hk
+
+# --- ANT Bank 蚂蚁银行(香港) ---
+DOMAIN-SUFFIX,antbank.hk
+
+# --- WeLab Bank 汇立银行 ---
+DOMAIN-SUFFIX,welab.bank
+
+# --- Airstar / EleBank 天星银行 ---
+DOMAIN-SUFFIX,airstarbank.com
+
+# --- Fubon+ 富邦香港 ---
+DOMAIN-SUFFIX,fubonbank.com.hk
+
+# --- CNCBI 中信银行国际 (inMotion) ---
+DOMAIN-SUFFIX,cncbinternational.com
+
+# --- AIA HK 友邦香港 (AIA+ / Smart+) ---
+DOMAIN-SUFFIX,aia.com.hk
+DOMAIN-SUFFIX,aia.com
+
+# --- Octopus / AlipayHK / iAM Smart ---
+DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,alipayhk.com
+DOMAIN-SUFFIX,iamsmart.gov.hk
