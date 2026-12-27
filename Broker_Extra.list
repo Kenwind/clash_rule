@@ -1,6 +1,6 @@
 #!name=Broker Extra
-#!desc=券商分流补充规则（配合 Arthur-vx/broker-rules 使用）
-#!updated=2026-12-26
+#!desc=券商分流补充规则（配合 Arthur-vx/broker-rules 使用，合并入 🏦 HK & Broker）
+#!updated=2026-12-27
 
 # --- Interactive Brokers (IBKR / 盈透) ---
 DOMAIN-SUFFIX,interactivebrokers.com
@@ -13,13 +13,25 @@ DOMAIN-SUFFIX,ibllc.com
 DOMAIN-SUFFIX,ibkrguides.com
 DOMAIN-SUFFIX,ibkr.info
 
+# --- Futu / Moomoo 富途 ---
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futuhk.com
+DOMAIN-SUFFIX,futu5.com
+DOMAIN-SUFFIX,moomoo.com
+
+# --- Longbridge 长桥 ---
+DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridge.sg
+DOMAIN-SUFFIX,longportapp.com
+DOMAIN-SUFFIX,lbkrs.com
+
 # --- 华泰涨乐全球通 (华泰国际，香港) ---
 DOMAIN-SUFFIX,htsc.com.hk
 DOMAIN-SUFFIX,htsc.hk
 DOMAIN-SUFFIX,zhangle.com.hk
 DOMAIN-SUFFIX,zlqqt.com
 
-# --- 致富证券 ChiefTrade / 发发证券 FaFa ---
+# --- 致富证券 ChiefTrade / 发发证券 FaFa / 熊猫 ---
 DOMAIN-SUFFIX,chiefgroup.com.hk
 DOMAIN-SUFFIX,chiefsec.com.hk
 DOMAIN-SUFFIX,chieftrade.com
@@ -39,15 +51,17 @@ DOMAIN-SUFFIX,fidelity.com
 DOMAIN-SUFFIX,fidelity.com.hk
 DOMAIN-SUFFIX,robinhood.com
 DOMAIN-SUFFIX,webull.com
+DOMAIN-SUFFIX,webull.hk
 DOMAIN-SUFFIX,webullfintech.com
 DOMAIN-SUFFIX,firstrade.com
 DOMAIN-SUFFIX,tastytrade.com
 DOMAIN-SUFFIX,vanguard.com
 
-# --- HK / Global Brokers 补充 ---
+# --- HK / Global Brokers 补充 (盈立 / 华盛 / 雪盈 / 辉立 / TradingView) ---
 DOMAIN-SUFFIX,usmart.hk
 DOMAIN-SUFFIX,usmartsg.com
 DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,snowballsecurities.com
 DOMAIN-SUFFIX,snowball-x.com
+DOMAIN-SUFFIX,poems.com.hk
 DOMAIN-SUFFIX,tradingview.com
